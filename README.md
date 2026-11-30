@@ -220,5 +220,5 @@ mvn exec:java -Dexec.mainClass="com.mycompany.sql.TestConnection"
 ---
 
 <p align="center">
-  Made with ❤️ as a DBMS Course Project — Phase 2
+  Made with ❤️ as a DBMS Course Project
 </p>
