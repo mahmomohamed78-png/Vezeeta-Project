@@ -48,11 +48,13 @@ The system allows:
 
 ## 🗂️ Database Diagrams
 
-### 📄 Relational Schema
-👉 [View Relational Schema (PDF)](database/diagrams/relational_schema.pdf)
+### Relational Schema
+![Relational Schema](database/diagrams/relational_schema.png)
+📥 [Download PDF](database/diagrams/relational_schema.pdf)
 
-### 📄 Conceptual ER Diagram (Chen Notation)
-👉 [View Conceptual ER Diagram (PDF)](database/diagrams/conceptual_ER_diagram.pdf)
+### Conceptual ER Diagram (Chen Notation)
+![Conceptual ER Diagram](database/diagrams/conceptual_ER_diagram.png)
+📥 [Download PDF](database/diagrams/conceptual_ER_diagram.pdf)
 
 ---
 
