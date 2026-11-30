@@ -1,0 +1,10 @@
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\com\mycompany\sql\DataSeeder.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\com\mycompany\sql\TestConnection.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\entities\Appointment.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\entities\Clinic.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\entities\Doctor.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\entities\DoctorPhone.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\entities\Patient.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\entities\PatientPhone.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\entities\Specialization.java
+C:\Users\mohamed\Documents\NetBeansProjects\sql-javaProgect\src\main\java\util\HibernateUtil.java

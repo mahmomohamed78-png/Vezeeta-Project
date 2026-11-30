@@ -1,0 +1,10 @@
+entities\Appointment.class
+entities\Clinic.class
+util\HibernateUtil.class
+entities\Patient.class
+entities\PatientPhone.class
+entities\Doctor.class
+entities\DoctorPhone.class
+com\mycompany\sql\TestConnection.class
+entities\Specialization.class
+com\mycompany\sql\DataSeeder.class
